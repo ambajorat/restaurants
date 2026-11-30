@@ -1456,5 +1456,203 @@
   "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
   "sitzen": "",
   "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Pizza Music",
+  "district": "Bramfeld",
+  "lat": 53.6152153,
+  "lon": 10.0759188,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "China Star",
+  "district": "Tonndorf",
+  "lat": 53.5890374,
+  "lon": 10.0980556,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Pane e Vino",
+  "district": "Farmsen-Berne",
+  "lat": 53.6203358,
+  "lon": 10.0976615,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Mediterrano",
+  "district": "Hammerbrook",
+  "lat": 53.5472458,
+  "lon": 10.0217911,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Hamburg-Kaffeerösterei",
+  "district": "Sasel",
+  "lat": 53.6510446,
+  "lon": 10.0951799,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Cafe Reinhardt",
+  "district": "Wellingsbüttel",
+  "lat": 53.640597,
+  "lon": 10.0823292,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Café Gegenüber",
+  "district": "Wilhelmsburg",
+  "lat": 53.5072528,
+  "lon": 9.9875864,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Kaffeeliebe",
+  "district": "Wilhelmsburg",
+  "lat": 53.5147302,
+  "lon": 9.9838288,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Wein- und Friesenstube",
+  "district": "Spadenland",
+  "lat": 53.4757261,
+  "lon": 10.0829642,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "New York Bagel Bar",
+  "district": "Sternschanze",
+  "lat": 53.5626626,
+  "lon": 9.9646483,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "GegenVind",
+  "district": "Altona-Nord",
+  "lat": 53.5600917,
+  "lon": 9.9487937,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Capo's Coffee",
+  "district": "HafenCity",
+  "lat": 53.542188,
+  "lon": 10.0044358,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Trattoria Ciao Bella (Bergedorf)",
+  "district": "Bergedorf",
+  "lat": 53.486475,
+  "lon": 10.2137625,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Casareccio",
+  "district": "Bergedorf",
+  "lat": 53.4951061,
+  "lon": 10.2062591,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Taverna Corfu",
+  "district": "Bergedorf",
+  "lat": 53.4855907,
+  "lon": 10.2178021,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "BeLaMi",
+  "district": "Bergedorf",
+  "lat": 53.4846961,
+  "lon": 10.218696,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Mio (Tibarg)",
+  "district": "Niendorf",
+  "lat": 53.6202944,
+  "lon": 9.9520538,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Kumpir (Grindelhof)",
+  "district": "Rotherbaum",
+  "lat": 53.567357,
+  "lon": 9.9814486,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
  }
 ]
