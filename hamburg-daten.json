@@ -1654,5 +1654,49 @@
   "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
   "sitzen": "",
   "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Villa im Park",
+  "district": "Eimsbüttel",
+  "lat": 53.5807773,
+  "lon": 9.9467087,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "JA ĂN (Spitzbergenweg)",
+  "district": "Rahlstedt",
+  "lat": 53.6278868,
+  "lon": 10.1674678,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Konfuzius",
+  "district": "Langenhorn",
+  "lat": 53.6778117,
+  "lon": 10.0011212,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Panda Palace",
+  "district": "Langenhorn",
+  "lat": 53.665156,
+  "lon": 10.024345,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
  }
 ]
