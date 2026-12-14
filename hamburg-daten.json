@@ -1698,5 +1698,38 @@
   "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
   "sitzen": "",
   "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "CARLS an der Elbphilharmonie",
+  "district": "HafenCity",
+  "lat": 53.5409386,
+  "lon": 9.9858875,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang (laut Quelle: OpenStreetMap)",
+  "sitzen": "Brasserie mit Bistro und Terrasse am Kaiserkai 69 (laut Quelle: hamburg-tourism.de)",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Störtebeker Beer & Dine (Elbphilharmonie)",
+  "district": "HafenCity",
+  "lat": 53.5413559,
+  "lon": 9.9835858,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Direkt mit den Aufzügen B vom Erdgeschoss oder Parkhaus erreichbar, 5. OG (laut Quelle: elbphilharmonie.de)",
+  "sitzen": "",
+  "toilette": "Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)"
+ },
+ {
+  "name": "Kaiser-Pavillon",
+  "district": "Neugraben-Fischbek",
+  "lat": 53.4724766,
+  "lon": 9.849819,
+  "src": "web",
+  "wc": "yes",
+  "zugang": "Stufenloser Zugang, Cuxhavener Str. 355 (laut Quelle: OpenStreetMap)",
+  "sitzen": "Großes asiatisches Buffet-Restaurant (laut Quelle)",
+  "toilette": "Barrierefreies WC im Restaurant (laut Quelle: OpenStreetMap)"
  }
 ]
