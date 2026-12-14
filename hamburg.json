@@ -2338,5 +2338,50 @@
   "score": 6,
   "notiz": "Zugang: Stufenloser Zugang (laut Quelle: OpenStreetMap) · Toilette: Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)",
   "adresse": null
+ },
+ {
+  "id": "hh-carls-an-der-elbphilharmonie",
+  "name": "CARLS an der Elbphilharmonie",
+  "stadt": "Hamburg",
+  "district": "HafenCity",
+  "lat": 53.5409386,
+  "lon": 9.9858875,
+  "quelle": "recherchiert",
+  "wc": "barrierefrei",
+  "zugang": "eingeschraenkt",
+  "platz": true,
+  "score": 8,
+  "notiz": "Zugang: Stufenloser Zugang (laut Quelle: OpenStreetMap) · Sitzen: Brasserie mit Bistro und Terrasse am Kaiserkai 69 (laut Quelle: hamburg-tourism.de) · Toilette: Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)",
+  "adresse": null
+ },
+ {
+  "id": "hh-stoertebeker-beer-dine-elbphilharmonie",
+  "name": "Störtebeker Beer & Dine (Elbphilharmonie)",
+  "stadt": "Hamburg",
+  "district": "HafenCity",
+  "lat": 53.5413559,
+  "lon": 9.9835858,
+  "quelle": "recherchiert",
+  "wc": "barrierefrei",
+  "zugang": "eingeschraenkt",
+  "platz": null,
+  "score": 6,
+  "notiz": "Zugang: Direkt mit den Aufzügen B vom Erdgeschoss oder Parkhaus erreichbar, 5. OG (laut Quelle: elbphilharmonie.de) · Toilette: Barrierefreies WC vorhanden (laut Quelle: OpenStreetMap)",
+  "adresse": null
+ },
+ {
+  "id": "hh-kaiser-pavillon",
+  "name": "Kaiser-Pavillon",
+  "stadt": "Hamburg",
+  "district": "Neugraben-Fischbek",
+  "lat": 53.4724766,
+  "lon": 9.849819,
+  "quelle": "recherchiert",
+  "wc": "barrierefrei",
+  "zugang": "eingeschraenkt",
+  "platz": true,
+  "score": 8,
+  "notiz": "Zugang: Stufenloser Zugang, Cuxhavener Str. 355 (laut Quelle: OpenStreetMap) · Sitzen: Großes asiatisches Buffet-Restaurant (laut Quelle) · Toilette: Barrierefreies WC im Restaurant (laut Quelle: OpenStreetMap)",
+  "adresse": null
  }
 ]
